@@ -25,3 +25,4 @@ https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz
 https://www.open-epg.com/files/qatar.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz
+https://www.open-epg.com/files/unitedstates.xml.gz
