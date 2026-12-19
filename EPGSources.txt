@@ -18,11 +18,8 @@ https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz
-https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz
-https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz
-https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz
-https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz
 https://www.open-epg.com/files/qatar.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz
 https://www.open-epg.com/files/unitedstates.xml.gz
+https://www.open-epg.com/files/uae.xml.gz
